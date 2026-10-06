@@ -50,4 +50,4 @@ I am an **Aspiring Fullstack Developer** with a strong focus on **Backend Logic*
 ---
 
 ### 📫 Let's Connect!
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/andrés-velez-a34ba123b)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/andres-velez-a34ba123b)

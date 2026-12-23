@@ -56,6 +56,7 @@ I am an **Aspiring Fullstack Developer** with a strong focus on **Backend Logic*
 
 
 ### Bitácora Dev · Desarrollo web e IA
+[Visita mi portafolio y mis artículos técnicos](https://andresvel3z768.github.io/andresvel3z768/)
 Comparto lo que aprendo sobre desarrollo web, APIs, automatización y herramientas de IA para developers.
 
 - [Instagram · @bitcora.dev](https://www.instagram.com/bitcora.dev/)

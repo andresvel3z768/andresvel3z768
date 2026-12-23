@@ -1,4 +1,6 @@
-# Hi there, I'm Andres Mateo! 👋
+# Hi, I'm Andrés Mateo Vélez Escobar 👋
+
+**Software developer in Medellín, Colombia | Desarrollador web y de software**
 
 <p align="center">
   <img src="https://vignette.wikia.nocookie.net/videojuego/images/2/2c/Pc_master_race.png/revision/latest?cb=20150320141344" width="200" alt="Dev Logo" />
@@ -50,4 +52,19 @@ I am an **Aspiring Fullstack Developer** with a strong focus on **Backend Logic*
 ---
 
 ### 📫 Let's Connect!
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/andres-velez-a34ba123b)
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andr%C3%A9s-velez-a34ba123b)
+
+
+### Bitácora Dev · Desarrollo web e IA
+Comparto lo que aprendo sobre desarrollo web, APIs, automatización y herramientas de IA para developers.
+
+- [Instagram · @bitcora.dev](https://www.instagram.com/bitcora.dev/)
+- [TikTok · @bitacoradev_](https://www.tiktok.com/@bitacoradev_)
+- [LinkedIn](https://www.linkedin.com/in/andr%C3%A9s-velez-a34ba123b)
+
+### Proyectos seleccionados
+- [Arquitectura hexagonal para cafetería](https://github.com/andresvel3z768/Arquitectura-hexagonal-Cofee-Special) — Java y diseño backend.
+- [Mecánicas Pólvora](https://mecanicas-polvora.pages.dev/) — demo de catálogo automotriz.
+- [Hotel High Thai](https://hotel-bruma-demo-andres.ovalpause3.chatgpt.site/) — demo de reservas hoteleras.
+
+Los sitios de demostración son prototipos, no negocios reales.
